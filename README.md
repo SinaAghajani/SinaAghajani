@@ -89,9 +89,14 @@
 ### Mobile & Cross-platform
 
 <p>
-  <img src="https://skillicons.dev/icons?i=react,native,android,flutter&perline=4" alt="React Native and Mobile Technologies" />
-  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
-  <img src="https://img.shields.io/badge/Capacitor-119EFF?style=for-the-badge&logo=capacitor&logoColor=white" alt="Capacitor" />
+  <img
+    src="https://skillicons.dev/icons?i=reactnative,android,flutter&perline=3"
+    alt="React Native, Android and Flutter"
+  />
+  <img
+    src="https://img.shields.io/badge/Capacitor-119EFF?style=for-the-badge&logo=capacitor&logoColor=white"
+    alt="Capacitor"
+  />
 </p>
 
 ### 3D & Creative Development
