@@ -1,6 +1,6 @@
  <!-- Profile Banner -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/SinaAghajani/SinaAghajani/main/assets//sina-github-banner.png
+  <img src="https://raw.githubusercontent.com/SinaAghajani/SinaAghajani/main/assets/sina-github-banner.png
 " width="100%" alt="Sina Aghajani Profile Banner" />
 </p>
 
