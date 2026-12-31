@@ -89,7 +89,8 @@
 ### Mobile & Cross-platform
 
 <p>
-  <img src="https://skillicons.dev/icons?i=android,flutter&perline=4" alt="Mobile Technologies" />
+  <img src="https://skillicons.dev/icons?i=react,native,android,flutter&perline=4" alt="React Native and Mobile Technologies" />
+  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
   <img src="https://img.shields.io/badge/Capacitor-119EFF?style=for-the-badge&logo=capacitor&logoColor=white" alt="Capacitor" />
 </p>
 
@@ -97,6 +98,11 @@
 
 <p>
   <img src="https://skillicons.dev/icons?i=threejs,blender,figma&perline=3" alt="3D and Design Tools" />
+  <img src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Three.js" />
+  <img src="https://img.shields.io/badge/React_Three_Fiber-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Three Fiber" />
+  <img src="https://img.shields.io/badge/WebGL-990000?style=for-the-badge&logo=webgl&logoColor=white" alt="WebGL" />
+  <img src="https://img.shields.io/badge/3D_Modeling-FF6F00?style=for-the-badge&logo=blender&logoColor=white" alt="3D Modeling" />
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
 </p>
 
 ### Development Tools
