@@ -1,6 +1,12 @@
-# Hi ✨, I'm Sina Aghajani!
+ <!-- Profile Banner -->
+<p align="center">
+  <img src="https://raw.githubusercontent.com/SinaAghajani/SinaAghajani/main/assets//sina-github-banner.png
+" width="100%" alt="Sina Aghajani Profile Banner" />
+</p>
 
-<h3 align="center">Frontend Developer · AI & EdTech Builder · Educator</h3>
+<h1 align="center">Hi ✨, I'm Sina Aghajani!</h1>
+
+<h3 align="center">Frontend Developer · AI & EdTech Builder · Bot Developer · Educator</h3>
 
 <p align="center">
   <a href="https://github.com/SinaAghajani">
@@ -18,15 +24,15 @@
 
 ## 👨‍💻 About Me
 
-🚀 My journey started with a curiosity about technology and a passion for building things that people can actually use.
+🚀 I'm passionate about technology, software development, and creating useful digital products.
 
-💻 I'm a Frontend Developer focused on building modern, responsive, and user-friendly web applications with React, Next.js, and TypeScript.
+💻 Frontend Developer focused on React, Next.js, TypeScript, and modern web technologies.
 
-🎓 I'm also an educator with a strong interest in Educational Technology, AI-powered learning experiences, and making technology more meaningful in education.
+🤖 I build Telegram and Bale bots, integrate AI models, and develop intelligent applications using APIs.
 
-🤖 I enjoy exploring AI-assisted development, building intelligent bots, and turning ideas into practical digital products.
+🎓 I'm also an educator interested in Educational Technology, AI-powered learning, and digital literacy.
 
-🎨 I care about clean architecture, thoughtful UI/UX, performance, accessibility, and the overall experience of a product.
+🎨 I enjoy designing clean interfaces, building practical solutions, and exploring new technologies.
 
 🌱 Always learning. Always building. Always experimenting.
 
@@ -34,51 +40,71 @@
 
 | Project | Description |
 |---|---|
-| 📚 **Dastoore** | An intelligent library of educational prompts designed for teachers and educational professionals. |
+| 📚 **Dastoore** | An intelligent educational prompt library for teachers and educational professionals. |
 | 🏎️ **North Road Racing** | An Iranian 3D racing game exploring Three.js and immersive web experiences. |
 | 🎮 **Persian Adventure** | An educational adventure experience for elementary students. |
-| 💰 **MoneyMind AI** | A personal finance management application with analytics and Persian calendar support. |
+| 💰 **MoneyMind AI** | A personal finance application with analytics and Persian calendar support. |
 | 💪 **FitMetric** | A fitness-oriented application. |
 | ✨ **Shirin-negar** | A creative software project. |
 | 🧙 **Wizarding Archives** | An interactive digital experience. |
 | 🏆 **Ghahreman Maharat** | An educational and gamified project. |
 
-## 🛠️ Languages & Tools
+## 🛠️ Languages & Technologies
 
 ### Frontend Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,redux,vite" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,vite&perline=8" alt="Frontend Technologies" />
 </p>
 
-### Backend & Bots
+### Backend & Programming
 
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,python,git,github" />
+  <img src="https://skillicons.dev/icons?i=nodejs,python,nestjs,express,git,github&perline=6" alt="Backend Technologies" />
+</p>
+
+### Bots & Messaging Platforms
+
+<p>
+  <img src="https://img.shields.io/badge/Telegram_Bot_API-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" />
+  <img src="https://img.shields.io/badge/Bale_Bot_API-00A884?style=for-the-badge&logo=telegram&logoColor=white" />
+  <img src="https://img.shields.io/badge/Node.js_Bots-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python_Bots-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+</p>
+
+### AI & API Integration
+
+<p>
+  <img src="https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/ChatGPT-74AA9C?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/DeepSeek-4D6BFE?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/REST_API-009688?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/AI_Integration-8A2BE2?style=for-the-badge" />
 </p>
 
 ### Mobile & Cross-platform
 
 <p>
-  <img src="https://skillicons.dev/icons?i=android,flutter" />
-</p>
-
-### AI & Workflow
-
-<p>
-  <img src="https://skillicons.dev/icons?i=openai,vscode,github" />
+  <img src="https://skillicons.dev/icons?i=android,flutter&perline=4" alt="Mobile Technologies" />
+  <img src="https://img.shields.io/badge/Capacitor-119EFF?style=for-the-badge&logo=capacitor&logoColor=white" />
 </p>
 
 ### 3D & Creative Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=threejs,blender,figma" />
+  <img src="https://skillicons.dev/icons?i=threejs,blender,figma&perline=3" alt="3D and Design Tools" />
+</p>
+
+### Development Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=vscode,github,git&perline=3" alt="Development Tools" />
 </p>
 
 ### Education & Research
 
 - Educational Technology
-- AI in Education
+- Artificial Intelligence in Education
 - Instructional Design
 - Digital Literacy
 - Educational Research
@@ -98,7 +124,7 @@
 ## 🐍 Contribution Snake
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/SinaAghajani/SinaAghajani/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
+  <img src="https://raw.githubusercontent.com/SinaAghajani/SinaAghajani/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake" />
 </p>
 
 ## 🌐 Connect With Me
@@ -112,7 +138,7 @@
 ---
 
 <p align="center">
-  <strong>Building meaningful things at the intersection of technology, creativity, and education. 💙</strong>
+  <strong>Building meaningful things at the intersection of technology, creativity, AI, and education. 💙</strong>
 </p>
 
 <p align="center">
