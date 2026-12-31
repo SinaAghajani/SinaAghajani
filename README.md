@@ -1,7 +1,11 @@
- <!-- Profile Banner -->
+
+<!-- Profile Banner -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/SinaAghajani/SinaAghajani/main/assets/sina-github-banner.png
-" width="100%" alt="Sina Aghajani Profile Banner" />
+  <img
+    src="https://raw.githubusercontent.com/SinaAghajani/SinaAghajani/main/assets/sina-github-banner.png"
+    width="100%"
+    alt="Sina Aghajani Profile Banner"
+  />
 </p>
 
 <h1 align="center">Hi ✨, I'm Sina Aghajani!</h1>
@@ -10,13 +14,13 @@
 
 <p align="center">
   <a href="https://github.com/SinaAghajani">
-    <img src="https://img.shields.io/badge/GitHub-SinaAghajani-181717?style=for-the-badge&logo=github" />
+    <img src="https://img.shields.io/badge/GitHub-SinaAghajani-181717?style=for-the-badge&logo=github" alt="GitHub" />
   </a>
   <a href="https://www.linkedin.com/in/sina-aghajani1/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
   </a>
   <a href="https://t.me/gaumarth">
-    <img src="https://img.shields.io/badge/Telegram-Contact-26A5E4?style=for-the-badge&logo=telegram" />
+    <img src="https://img.shields.io/badge/Telegram-Contact-26A5E4?style=for-the-badge&logo=telegram" alt="Telegram" />
   </a>
 </p>
 
@@ -66,27 +70,27 @@
 ### Bots & Messaging Platforms
 
 <p>
-  <img src="https://img.shields.io/badge/Telegram_Bot_API-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" />
-  <img src="https://img.shields.io/badge/Bale_Bot_API-00A884?style=for-the-badge&logo=telegram&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js_Bots-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python_Bots-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Telegram_Bot_API-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram Bot API" />
+  <img src="https://img.shields.io/badge/Bale_Bot_API-00A884?style=for-the-badge&logo=telegram&logoColor=white" alt="Bale Bot API" />
+  <img src="https://img.shields.io/badge/Node.js_Bots-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js Bots" />
+  <img src="https://img.shields.io/badge/Python_Bots-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python Bots" />
 </p>
 
 ### AI & API Integration
 
 <p>
-  <img src="https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/ChatGPT-74AA9C?style=for-the-badge&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/DeepSeek-4D6BFE?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/REST_API-009688?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/AI_Integration-8A2BE2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI API" />
+  <img src="https://img.shields.io/badge/ChatGPT-74AA9C?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT" />
+  <img src="https://img.shields.io/badge/DeepSeek-4D6BFE?style=for-the-badge" alt="DeepSeek" />
+  <img src="https://img.shields.io/badge/REST_API-009688?style=for-the-badge" alt="REST API" />
+  <img src="https://img.shields.io/badge/AI_Integration-8A2BE2?style=for-the-badge" alt="AI Integration" />
 </p>
 
 ### Mobile & Cross-platform
 
 <p>
   <img src="https://skillicons.dev/icons?i=android,flutter&perline=4" alt="Mobile Technologies" />
-  <img src="https://img.shields.io/badge/Capacitor-119EFF?style=for-the-badge&logo=capacitor&logoColor=white" />
+  <img src="https://img.shields.io/badge/Capacitor-119EFF?style=for-the-badge&logo=capacitor&logoColor=white" alt="Capacitor" />
 </p>
 
 ### 3D & Creative Development
@@ -113,18 +117,33 @@
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=SinaAghajani&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SinaAghajani&layout=compact&theme=tokyonight&hide_border=true" />
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=SinaAghajani&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"
+    height="180"
+    alt="GitHub Stats"
+  />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=SinaAghajani&layout=compact&theme=tokyonight&hide_border=true"
+    height="180"
+    alt="Top Languages"
+  />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=SinaAghajani&theme=tokyonight&hide_border=true" />
+  <img
+    src="https://streak-stats.demolab.com?user=SinaAghajani&theme=tokyonight&hide_border=true"
+    alt="GitHub Streak"
+  />
 </p>
 
 ## 🐍 Contribution Snake
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/SinaAghajani/SinaAghajani/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake" />
+  <img
+    src="https://raw.githubusercontent.com/SinaAghajani/SinaAghajani/output/github-contribution-grid-snake-dark.svg"
+    width="100%"
+    alt="GitHub Contribution Snake"
+  />
 </p>
 
 ## 🌐 Connect With Me
@@ -142,5 +161,8 @@
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:0891B2&height=100&section=footer" />
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:0891B2&height=100&section=footer"
+    alt="Footer Wave"
+  />
 </p>
