@@ -19,7 +19,7 @@
   <a href="https://www.linkedin.com/in/sina-aghajani1/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
   </a>
-  <a href="https://t.me/gaumarth">
+  <a href="https://t.me/def_borna">
     <img src="https://img.shields.io/badge/Telegram-Contact-26A5E4?style=for-the-badge&logo=telegram" alt="Telegram" />
   </a>
 </p>
