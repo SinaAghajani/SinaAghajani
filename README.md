@@ -120,27 +120,22 @@
 - Educational Research
 - Interactive Learning Experiences
 
+
 ## 📊 GitHub Statistics
 
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=SinaAghajani&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"
+    src="https://github-stats-extended.vercel.app/api?username=SinaAghajani&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"
     height="180"
     alt="GitHub Stats"
   />
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=SinaAghajani&layout=compact&theme=tokyonight&hide_border=true"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=SinaAghajani&layout=compact&theme=tokyonight&hide_border=true"
     height="180"
     alt="Top Languages"
   />
 </p>
 
-<p align="center">
-  <img
-    src="https://streak-stats.demolab.com?user=SinaAghajani&theme=tokyonight&hide_border=true"
-    alt="GitHub Streak"
-  />
-</p>
 
 ## 🐍 Contribution Snake
 
